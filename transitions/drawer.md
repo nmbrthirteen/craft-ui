@@ -72,7 +72,7 @@ Also `<dialog>` + `showModal()`; only the geometry differs from
   `inset: auto 0 0 0`, `height: auto`, `translate: 0 100%`.
 - Slide only. Fading a full-height surface while it moves makes the page behind
   shimmer through it.
-- `100dvh`, not `100vh`, so mobile browser chrome never crops the drawer footer.
+- `100dvh` over `100vh`, so mobile browser chrome never crops the drawer footer.
 - The backdrop keeps a fixed color and fades with `opacity`, which stays on the
   compositor. Animating `background` would repaint every frame.
 - Reduced motion swaps the slide for a plain fade; a full-height surface still

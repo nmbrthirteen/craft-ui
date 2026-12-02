@@ -4,8 +4,8 @@ A checkmark that draws itself once. Payment sent, upload finished, settings
 saved.
 
 This is the one place long motion is right: it confirms, it runs once, and the
-user is watching. Never attach it to actions that repeat all day
-([motion.md](../motion.md#1-should-this-animate-at-all)).
+user is watching. Reserve it for rare confirmations; actions that repeat all
+day stay instant ([motion.md](../motion.md#1-should-this-animate-at-all)).
 
 ## HTML
 

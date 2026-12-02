@@ -69,6 +69,6 @@ function dismiss(slot) {
 - Enter runs `--motion-base`, exit `--motion-fast`: one step below, per the
   catalog's exit rule.
 - Enter slides up from below; exit fades in place with a slight shrink. Leaving
-  the way it came would look dismissed by the user, and it wasn't.
-- `aria-live="polite"` on the stack, once, not per toast.
+  the way it came would read as a user dismissal.
+- `aria-live="polite"` on the stack, set once for the whole stack.
 - Cap the stack around three; dismiss the oldest when a new one lands.

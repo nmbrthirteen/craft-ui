@@ -11,7 +11,7 @@ whole trigger, and JS appears only where the platform has no primitive yet.
 
 ## Shared conventions
 
-- **Tokens** come from [`_root.css`](./_root.css): four durations, three eases,
+- **Tokens** come from [`_root.css`](./_root.css): four durations, four eases,
   one stagger step, two delays, one movement multiplier. Recipes never
   hardcode timing, except the two ambient loops (skeleton pulse, button
   spinner).
@@ -98,12 +98,11 @@ means the answer is no animation ([../motion.md](../motion.md#the-decision)).
 
 1. Add [`_root.css`](./_root.css) to the global stylesheet once. Projects with
    existing motion tokens: map names instead of duplicating scales.
-2. Paste the recipe. Keep the property lists enumerated; `transition: all` is
-   a floor violation, and the enumerated lists are what keep unrelated style
-   changes from riding along.
+2. Paste the recipe. Keep the property lists enumerated. They keep unrelated
+   style changes from riding along.
 3. Wire the state attribute the recipe documents. If the project toggles a
-   different attribute or class, adapt the selector, never bolt on a second
-   state.
+   different attribute or class, adapt the selector to it. One state
+   attribute per component.
 4. Keep the reduced-motion behavior: `--motion-travel` and the shortened
    durations, plus the local guards in skeleton, button-loading, drawer,
    accordion, and tabs.

@@ -64,5 +64,5 @@ function swapText(host, next) {
   signs flipped.
 - `tabular-nums` holds the width steady for numeric swaps
   ([typography.md](../typography.md)).
-- The loop marks all children out, not just the last, so a rapid double update
+- The loop marks every child out, the last included, so a rapid double update
   can't strand a ghost value.

@@ -44,7 +44,7 @@ free and there is no open/close JS to write.
 - Transitions read their timing from the destination state, so the closed state
   carrying `--motion-fast` and the open state overriding to `--motion-base` is
   what makes closing faster than opening
-  ([motion.md](../motion.md#6-enter-and-exit-arent-symmetric)).
+  ([motion.md](../motion.md#6-exits-are-quicker-than-enters)).
 - `transform-origin` must match the anchor side: `top` for a menu below the
   trigger, `bottom` above it, `top left` when it hangs off a corner. Growth from
   anywhere but the trigger breaks the illusion that the trigger produced it.

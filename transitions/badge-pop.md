@@ -57,7 +57,7 @@ function setCount(badge, n) {
 
 - `--ease-pop` is the only overshoot in the token set, and this is the kind of
   moment that earns it: small, rare, and worth a wink. It never becomes the
-  house curve ([motion.md](../motion.md#3-which-easing)).
+  house curve ([motion.md](../motion.md#3-which-curve)).
 - Enter from `scale: 0.5`, respecting the floor's ban on `scale(0)` entrances;
   at badge size the half-scale start still reads as popping from nothing.
 - `tabular-nums` so 9 to 10 doesn't wobble the pill width

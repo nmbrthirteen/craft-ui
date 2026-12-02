@@ -55,8 +55,8 @@ Built on `<details>`, so keyboard and semantics come free.
   [reveal exception](../motion.md#the-reveal-exception) to the
   transform-and-opacity rule.
 - `interpolate-size: allow-keywords` is what lets `block-size` tween to `auto`.
-  Where unsupported the accordion still opens, it just snaps: the right
-  fallback, since the tween is polish and the disclosure is function.
+  Where unsupported, the accordion still opens and snaps into place. The
+  disclosure works either way.
 - For a non-`<details>` container, put the same `block-size` transition on a
   wrapper and toggle a `data-open` attribute; the mechanics are identical.
 - Chevron rotates in the same duration as the body so the two read as one

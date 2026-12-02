@@ -34,7 +34,7 @@ states, onboarding steps, the first paint of a short list.
 - `--i` is set inline per child; when rendering a list, write it from the loop
   index. `sibling-index()` will make this automatic once it's broadly shipped.
 - Entrances only. Exits leave as one motion; a staggered exit makes the user
-  wait for furniture ([motion.md](../motion.md#entrances-split-and-stagger)).
+  wait for furniture ([motion-techniques.md](../motion-techniques.md#stagger)).
 - 30ms is the default step. Hero copy can stretch to 60-80ms by overriding
   `--motion-stagger` on the group; past about eight items, clamp `--i` so the
   tail arrives together.

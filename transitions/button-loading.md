@@ -98,11 +98,11 @@ async function save(button) {
 
 - The spinner is absolutely positioned over the label, so the button keeps the
   label's width and nothing reflows.
-- `pointer-events: none` plus `aria-busy`, rather than `disabled`: `disabled`
-  throws keyboard focus somewhere else mid-action. Because keyboard activation
+- `pointer-events: none` plus `aria-busy` keep keyboard focus on the button.
+  `disabled` throws focus somewhere else mid-action. Because keyboard activation
   still fires `click`, the early return on `aria-busy="true"` is required, not
   optional.
 - The spinner is a progress indicator, so reduced motion slows it to a stepped
-  tick instead of removing it; a frozen ring reads as hung.
+  tick. A frozen ring reads as hung.
 - On success, clear `aria-busy` and chain [success-draw](./success-draw.md)
   in the label slot if the moment deserves it.

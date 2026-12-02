@@ -57,7 +57,7 @@ hovers; the immediate exit gets out of the way the moment attention moves on.
   ([motion.md](../motion.md) covers the perceived-speed reasoning).
 - Hover is gated to real pointers so a tap on touch doesn't leave the tip stuck
   open. Focus stays ungated, so keyboard users always get the hint.
-- `role="tooltip"` plus `aria-describedby` keeps it announced. Never put
-  anything interactive inside.
+- `role="tooltip"` plus `aria-describedby` keeps it announced. Keep the content
+  to text; interactive content belongs in a popover.
 - The delay is a wait and `--motion-travel` zeroes the 2px rise, so reduced
   motion needs nothing extra here.

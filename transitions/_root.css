@@ -11,10 +11,11 @@
 
   --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
   --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1); /* drag-driven drawers and sheets */
   --ease-pop: linear(0, 0.68 34%, 1.06 68%, 0.99 86%, 1);
 }
 
-/* One switch for the catalog. Reduced motion means gentler, not none: fades
+/* One switch for the catalog. Reduced motion keeps gentle motion: fades
    keep running at --motion-fast, and --motion-travel zeroes every translate,
    scale, and rotate that recipes derive from it. Durations stay nonzero so JS
    waiting on transitionend still resolves. */

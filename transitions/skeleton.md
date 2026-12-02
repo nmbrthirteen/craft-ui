@@ -46,9 +46,9 @@ container.
   as a bug regardless of how smooth the fade is.
 - Pulse opacity on the whole placeholder rather than sweeping a shimmer band:
   cheaper, calmer, and it doesn't fight the content fade at handoff.
-- Fade the loaded container in once. Don't stagger rows arriving from a fetch;
-  loading is not an entrance to celebrate.
+- Fade the loaded container in once. Rows from a fetch arrive together in
+  one fade.
 - Delay showing the skeleton by 150-300ms (CSS `animation-delay` on a fade-in,
-  or a JS timer). Fast responses should never flash a placeholder.
-- The pulse duration is intentionally untokened; it's ambient, not an event,
+  or a JS timer). Fast responses then skip the placeholder entirely.
+- The pulse duration is intentionally untokened; it's ambient background motion,
   so the reduced-motion block handles it explicitly.

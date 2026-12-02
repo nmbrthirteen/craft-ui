@@ -6,7 +6,7 @@ options.
 Two copies of the list are stacked. The top copy is styled fully active and
 clipped to a window; moving the window is the entire animation. Label colors
 cross over inside the moving edge for free, which per-tab color transitions
-can't reproduce ([motion.md](../motion.md) describes the technique).
+can't reproduce ([motion-techniques.md](../motion-techniques.md#clip-path-reveals) describes the technique).
 
 ## HTML
 

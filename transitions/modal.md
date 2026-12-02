@@ -63,8 +63,8 @@ Open with `dialog.showModal()`, close with `dialog.close()`.
 
 ## Notes
 
-- Close with `dialog.close()`, never by hiding the element yourself, or the exit
-  transition is skipped.
+- Close with `dialog.close()`. Hiding the element yourself skips the exit
+  transition.
 - The small rise plus scale reads as the dialog arriving. A bare opacity fade on
   a large surface reads as a rendering glitch.
 - The backdrop keeps a fixed color and fades with `opacity`, which stays on the
